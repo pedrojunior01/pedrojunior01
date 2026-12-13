@@ -43,7 +43,6 @@ Backend · Aplicações Desktop · IA Local · Automação de Processos · Siste
 
 - **E-mail:** [pedrojunior.a90@gmail.com](mailto:pedrojunior.a90@gmail.com)
 - **Instagram:** [@nebulo_a90](https://instagram.com/nebulo_a90)
-- **Twitch:** [nebuloa90](https://www.twitch.tv/nebuloa90)
 
 <div align="center">
 
