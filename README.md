@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d1117,55:6e40c9,100:e93fd8&text=Pedro%20Junior&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Backend%20%C2%B7%20Desktop%20%C2%B7%20IA%20Local&descAlignY=62&descSize=17" width="100%" alt="Pedro Junior" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d1117,55:6e40c9,100:e93fd8&text=Pedro%20Junior&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Backend%20%C2%B7%20Desktop%20%C2%B7%20IA%20Local&descAlignY=62&descSize=17" width="100%" alt="PEDRO JUNIOR" />
 
 </div>
 
